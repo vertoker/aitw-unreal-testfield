@@ -12,5 +12,6 @@ public class AITW_TestTarget : TargetRules
 		DefaultBuildSettings = BuildSettingsVersion.V8;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
 		ExtraModuleNames.Add("AITW_Test");
+		ExtraModuleNames.Add("ColorCube");
 	}
 }
