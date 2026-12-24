@@ -1,0 +1,270 @@
+# Detect text automatically and use LF in the Git index.
+* text=auto
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+
+# Use native line endings for platform-specific scripts.
+*.sh text eol=lf
+*.bash text eol=lf
+*.command text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Store resources in LFS and report content conflicts as binary.
+[attr]lfs filter=lfs diff=lfs -merge -text
+
+# Use Revision Control > Diff in Unreal Editor for supported assets.
+# For supported merges, run UnrealEditor Project.uproject -diff remote local base result with full asset files.
+
+# Match resource extensions in either case on all platforms.
+# Unreal packages, external actors, and package sidecars.
+*.[uU][aA][sS][sS][eE][tT] lfs
+*.[uU][mM][aA][pP] lfs
+*.[uU][bB][uU][lL][kK] lfs
+*.[uU][pP][tT][nN][lL] lfs
+*.[uU][eE][xX][pP] lfs
+*.[uU][pP][aA][yY][lL][oO][aA][dD] lfs
+*.[uU][pP][aA][cC][kK] lfs
+
+# Cooked containers, shader libraries, and compiled localization.
+*.[pP][aA][kK] lfs
+*.[sS][iI][gG] lfs
+*.[uU][cC][aA][sS] lfs
+*.[uU][tT][oO][cC] lfs
+*.[uU][sS][hH][aA][dD][eE][rR][bB][yY][tT][eE][cC][oO][dD][eE] lfs
+*.[uU][sS][hH][aA][dD][eE][rR][cC][oO][dD][eE] lfs
+*.[uU][sS][hH][aA][dD][eE][rR][pP][iI][pP][eE][lL][iI][nN][eE][sS] lfs
+*.[uU][pP][iI][pP][eE][lL][iI][nN][eE][cC][aA][cC][hH][eE] lfs
+*.[dD][xX][bB][cC] lfs
+*.[dD][xX][iI][lL] lfs
+*.[mM][eE][tT][aA][lL][lL][iI][bB] lfs
+*.[sS][pP][vV] lfs
+*.[lL][oO][cC][mM][eE][tT][aA] lfs
+*.[lL][oO][cC][rR][eE][sS] lfs
+
+# Meshes, DCC projects, and geometry caches.
+*.3[dD][mM] lfs
+*.3[dD][sS] lfs
+*.[aA][bB][cC] lfs
+*.[bB][lL][eE][nN][dD] lfs
+*.[bB][vV][hH] lfs
+*.[cC]4[dD] lfs
+*.[cC][aA][dD] lfs
+*.[cC][aA][mM] lfs
+*.[cC][aA][sS] lfs
+*.[cC][gG][rR] lfs
+*.[dD][aA][eE] lfs
+*.[dD][gG][nN] lfs
+*.[dD][wW][gG] lfs
+*.[dD][xX][fF] lfs
+*.[eE]57 lfs
+*.[fF][bB][xX] lfs
+*.[gG][lL][bB] lfs
+*.[gG][lL][tT][fF] lfs
+*.[iI][aA][mM] lfs
+*.[iI][fF][cC] lfs
+*.[iI][gG][eE][sS] lfs
+*.[iI][gG][sS] lfs
+*.[iI][pP][tT] lfs
+*.[jJ][aA][sS] lfs
+*.[lL][wW][oO] lfs
+*.[lL][wW][sS] lfs
+*.[lL][xX][oO] lfs
+*.[mM][aA] lfs
+*.[mM][aA][xX] lfs
+*.[mM][bB] lfs
+*.[mM][tT][lL] lfs
+*.[oO][bB][jJ] lfs
+*.[pP][cC][dD] lfs
+*.[pP][lL][yY] lfs
+*.[pP][rR][tT] lfs
+*.[sS][kK][pP] lfs
+*.[sS][lL][dD][aA][sS][mM] lfs
+*.[sS][lL][dD][pP][rR][tT] lfs
+*.[sS][tT][eE][pP] lfs
+*.[sS][tT][lL] lfs
+*.[sS][tT][pP] lfs
+*.[tT]3[dD] lfs
+*.[uU][dD][aA][tT][aA][sS][mM][iI][tT][hH] lfs
+*.[uU][sS][dD] lfs
+*.[uU][sS][dD][aA] lfs
+*.[uU][sS][dD][cC] lfs
+*.[uU][sS][dD][zZ] lfs
+*.[vV][oO][xX] lfs
+*.[vV][rR][mM] lfs
+*.[wW][rR][lL] lfs
+*.[xX]3[dD] lfs
+*.[zZ][tT][lL] lfs
+
+# Textures, images, vector art, and layered source files.
+*.[aA][fF][dD][eE][sS][iI][gG][nN] lfs
+*.[aA][fF][pP][hH][oO][tT][oO] lfs
+*.[aA][iI] lfs
+*.[aA][sS][eE] lfs
+*.[aA][sS][eE][pP][rR][iI][tT][eE] lfs
+*.[aA][sS][tT][cC] lfs
+*.[aA][vV][iI][fF] lfs
+*.[bB][aA][sS][iI][sS] lfs
+*.[bB][mM][pP] lfs
+*.[cC][lL][iI][pP] lfs
+*.[dD][dD][sS] lfs
+*.[dD][nN][gG] lfs
+*.[eE][pP][sS] lfs
+*.[eE][xX][rR] lfs
+*.[gG][iI][fF] lfs
+*.[hH][dD][rR] lfs
+*.[hH][eE][iI][cC] lfs
+*.[hH][eE][iI][fF] lfs
+*.[iI][cC][nN][sS] lfs
+*.[iI][cC][oO] lfs
+*.[iI][fF][fF] lfs
+*.[jJ]2[kK] lfs
+*.[jJ][pP]2 lfs
+*.[jJ][pP][eE][gG] lfs
+*.[jJ][pP][gG] lfs
+*.[jJ][xX][lL] lfs
+*.[kK][rR][aA] lfs
+*.[kK][tT][xX] lfs
+*.[kK][tT][xX]2 lfs
+*.[oO][rR][aA] lfs
+*.[pP][cC][xX] lfs
+*.[pP][iI][cC] lfs
+*.[pP][iI][cC][tT] lfs
+*.[pP][nN][gG] lfs
+*.[pP][sS][bB] lfs
+*.[pP][sS][dD] lfs
+*.[pP][vV][rR] lfs
+*.[qQ][oO][iI] lfs
+*.[rR][aA][fF] lfs
+*.[rR]8 lfs
+*.[rR]16 lfs
+*.[rR][aA][wW] lfs
+*.[rR][gG][bB] lfs
+*.[rR][gG][bB][aA] lfs
+*.[sS][bB][sS] lfs
+*.[sS][bB][sS][aA][rR] lfs
+*.[sS][vV][gG] lfs
+*.[sS][vV][gG][zZ] lfs
+*.[tT][gG][aA] lfs
+*.[tT][iI][fF] lfs
+*.[tT][iI][fF][fF] lfs
+*.[uU][aA][sS][tT][cC] lfs
+*.[wW][eE][bB][pP] lfs
+*.[xX][cC][fF] lfs
+
+# Audio, audio middleware banks, and music project files.
+*.[aA][aA][cC] lfs
+*.[aA][cC]3 lfs
+*.[aA][iI][fF] lfs
+*.[aA][iI][fF][fF] lfs
+*.[aA][kK][dD] lfs
+*.[aA][lL][aA][cC] lfs
+*.[aA][mM][bB] lfs
+*.[aA][uU] lfs
+*.[bB][aA][nN][kK] lfs
+*.[fF][lL][aA][cC] lfs
+*.[fF][sS][bB] lfs
+*.[iI][tT] lfs
+*.[mM]4[aA] lfs
+*.[mM][iI][dD] lfs
+*.[mM][iI][dD][iI] lfs
+*.[mM][oO][dD] lfs
+*.[mM][pP]3 lfs
+*.[mM][pP][cC] lfs
+*.[oO][gG][gG] lfs
+*.[oO][pP][uU][sS] lfs
+*.[sS]3[mM] lfs
+*.[sS][pP][xX] lfs
+*.[wW][aA][vV] lfs
+*.[wW][eE][mM] lfs
+*.[wW][mM][aA] lfs
+*.[xX][mM] lfs
+
+# Video and media containers.
+*.[aA][sS][fF] lfs
+*.[aA][vV][iI] lfs
+*.[bB][iI][kK] lfs
+*.[bB][kK]2 lfs
+*.[fF][lL][vV] lfs
+*.[mM]2[tT] lfs
+*.[mM]2[tT][sS] lfs
+*.[mM]4[vV] lfs
+*.[mM][kK][vV] lfs
+*.[mM][oO][vV] lfs
+*.[mM][pP]4 lfs
+*.[mM][pP][eE][gG] lfs
+*.[mM][pP][gG] lfs
+*.[mM][xX][fF] lfs
+*.[oO][gG][vV] lfs
+*.[wW][eE][bB][mM] lfs
+*.[wW][mM][vV] lfs
+**/Content/Movies/**/*.[tT][sS] lfs
+**/Content/Movies/**/*.[mM][tT][sS] lfs
+
+# Fonts, documents, and presentation assets.
+*.[dD][oO][cC] lfs
+*.[dD][oO][cC][xX] lfs
+*.[eE][oO][tT] lfs
+*.[eE][pP][uU][bB] lfs
+*.[oO][dD][fF] lfs
+*.[oO][dD][pP] lfs
+*.[oO][dD][sS] lfs
+*.[oO][dD][tT] lfs
+*.[oO][tT][fF] lfs
+*.[pP][dD][fF] lfs
+*.[pP][pP][tT] lfs
+*.[pP][pP][tT][xX] lfs
+*.[tT][tT][cC] lfs
+*.[tT][tT][fF] lfs
+*.[wW][oO][fF][fF] lfs
+*.[wW][oO][fF][fF]2 lfs
+*.[xX][lL][sS] lfs
+*.[xX][lL][sS][xX] lfs
+
+# Archives, install packages, and disk images.
+*.7[zZ] lfs
+*.[aA][aA][rR] lfs
+*.[aA][aA][bB] lfs
+*.[aA][pP][kK] lfs
+*.[aA][pP][pP][xX] lfs
+*.[bB][rR] lfs
+*.[bB][zZ]2 lfs
+*.[cC][aA][bB] lfs
+*.[dD][eE][bB] lfs
+*.[dD][mM][gG] lfs
+*.[gG][zZ] lfs
+*.[iI][pP][aA] lfs
+*.[iI][sS][oO] lfs
+*.[jJ][aA][rR] lfs
+*.[lL][zZ]4 lfs
+*.[lL][zZ][mM][aA] lfs
+*.[mM][sS][iI][xX] lfs
+*.[mM][sS][iI] lfs
+*.[rR][aA][rR] lfs
+*.[rR][pP][mM] lfs
+*.[tT][aA][rR] lfs
+*.[tT][gG][zZ] lfs
+*.[xX][zZ] lfs
+*.[zZ][iI][pP] lfs
+*.[zZ][sS][tT] lfs
+
+# Prebuilt dependencies, binary data, and databases.
+*.[aA] lfs
+*.[bB][iI][nN] lfs
+*.[bB][lL][oO][bB] lfs
+*.[bB][yY][tT][eE][sS] lfs
+*.[dD][aA][tT] lfs
+*.[dD][bB] lfs
+*.[dD][lL][lL] lfs
+*.[dD][yY][lL][iI][bB] lfs
+*.[eE][xX][eE] lfs
+*.[lL][iI][bB] lfs
+*.[nN][uU][pP][kK][gG] lfs
+*.[pP][dD][bB] lfs
+*.[pP][yY][dD] lfs
+*.[rR][lL][iI][bB] lfs
+*.[sS][oO] lfs
+*.[sS][oO].* lfs
+*.[sS][qQ][lL][iI][tT][eE] lfs
+*.[sS][qQ][lL][iI][tT][eE]3 lfs
+*.[wW][aA][sS][mM] lfs
