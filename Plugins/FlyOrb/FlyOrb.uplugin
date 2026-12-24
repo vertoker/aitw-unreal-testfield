@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Fly Orb",
+	"Description": "A small orb that wanders in short flights and avoids blocking collision.",
+	"Category": "Gameplay",
+	"CanContainContent": true,
+	"Modules": [
+		{
+			"Name": "FlyOrb",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

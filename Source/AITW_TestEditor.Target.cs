@@ -13,5 +13,12 @@ public class AITW_TestEditorTarget : TargetRules
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
 		ExtraModuleNames.Add("AITW_Test");
 		ExtraModuleNames.Add("ColorCube");
+
+		// UBT's MSVC toolchain emits the IFC for the lamp's named module.
+		if (Platform == UnrealTargetPlatform.Win64)
+		{
+			bEnableCppModules = true;
+			ExtraModuleNames.Add("SosLamp");
+		}
 	}
 }
