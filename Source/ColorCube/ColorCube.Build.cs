@@ -8,5 +8,10 @@ public class ColorCube : ModuleRules
 		PrivatePCHHeaderFile = "Private/ColorCubePCH.h";
 
 		PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine" });
+
+		if (Target.bBuildEditor)
+		{
+			PrivateDependencyModuleNames.Add("UnrealEd");
+		}
 	}
 }
