@@ -18,7 +18,6 @@ public:
 	FOnStateChanged& OnStateChanged() { return StateChanged; }
 	FString DescribeTimers() const;
 
-protected:
 	virtual void BeginPlay() override;
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 
@@ -47,8 +46,8 @@ protected:
 
 private:
 	void HandleStateChanged(bool bPulseActive, int32 EventsSent);
-	void SetStateReadout(bool bPulseActive, int32 EventsSent);
-	void UpdateTimerReadout();
+	void SetStateReadout(bool bPulseActive, int32 EventsSent) const;
+	void UpdateTimerReadout() const;
 
 	UPROPERTY(VisibleAnywhere, Category = "Demo")
 	TObjectPtr<UDelegateTimerDemoSource> Source;

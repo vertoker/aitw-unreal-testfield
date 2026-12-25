@@ -11,8 +11,8 @@ namespace
 {
 	constexpr float RepeatSeconds = 4.0f;
 	constexpr float PulseSeconds = 1.5f;
-	const FColor ReadyColor(125, 226, 255);
-	const FColor PulseColor(255, 213, 107);
+	constexpr FColor ReadyColor(125, 226, 255);
+	constexpr FColor PulseColor(255, 213, 107);
 }
 
 void UDelegateTimerDemoSource::BeginPlay()
@@ -125,28 +125,27 @@ void ADelegateTimerDemoStation::EndPlay(const EEndPlayReason::Type EndPlayReason
 	Super::EndPlay(EndPlayReason);
 }
 
-void ADelegateTimerDemoStation::Tick(float DeltaSeconds)
+void ADelegateTimerDemoStation::Tick(const float DeltaSeconds)
 {
 	Super::Tick(DeltaSeconds);
 	UpdateTimerReadout();
 }
 
-void ADelegateTimerDemoStation::UpdateTimerReadout()
+void ADelegateTimerDemoStation::UpdateTimerReadout() const
 {
-	const FString Timers = Source->DescribeTimers();
-	if (TimerReadout->Text.ToString() != Timers)
+	if (const FString Timers = Source->DescribeTimers(); TimerReadout->Text.ToString() != Timers)
 	{
 		TimerReadout->SetText(FText::FromString(Timers));
 	}
 }
 
-void ADelegateTimerDemoStation::HandleStateChanged(bool bPulseActive, int32 EventsSent)
+void ADelegateTimerDemoStation::HandleStateChanged(const bool bPulseActive, const int32 EventsSent)
 {
 	++EventsReceived;
 	SetStateReadout(bPulseActive, EventsSent);
 }
 
-void ADelegateTimerDemoStation::SetStateReadout(bool bPulseActive, int32 EventsSent)
+void ADelegateTimerDemoStation::SetStateReadout(const bool bPulseActive, const int32 EventsSent) const
 {
 	StateReadout->SetTextRenderColor(bPulseActive ? PulseColor : ReadyColor);
 	StateReadout->SetText(FText::FromString(FString::Printf(TEXT("Subscriber: %s\nSent: %d | Received: %d"),
