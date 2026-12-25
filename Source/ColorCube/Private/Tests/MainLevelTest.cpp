@@ -18,7 +18,7 @@
 
 namespace
 {
-	constexpr TCHAR MainLevelPackage[] = TEXT("/Game/MainLevel");
+	constexpr TCHAR MainLevelPackage[] = TEXT("/Game/AITW_Test/MainLevel");
 	const FName CubeColorParameter(TEXT("CubeColor"));
 
 	bool OpenTestMap(FAutomationTestBase& Test)

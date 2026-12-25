@@ -5,9 +5,9 @@
 | Где смотреть | Что там |
 | --- | --- |
 | [`AITW_Test.uproject`](../AITW_Test.uproject) | Версия UE, модули, плагины. |
-| [`Source/`](../Source/) | Runtime-модуль `AITW_Test` и цели `AITW_Test` (Game), `AITW_TestEditor` (Editor). Зависимости модуля в [`AITW_Test.Build.cs`](../Source/AITW_Test/AITW_Test.Build.cs). |
-| [`Config/`](../Config/) | Проектные `Default*.ini`. В `DefaultEngine.ini` игровой `GameDefaultMap` указывает на `/Engine/Maps/Templates/OpenWorld`. |
-| [`Content/`](../Content/) | Карты `/Game/MainLevel` и `/Game/TestLevel`. У `MainLevel` есть внешние пакеты в `__ExternalActors__` и `__ExternalObjects__`. Для проверки открывай нужную карту явно. |
+| [`Source/`](../Source/) | Runtime-модуль `AITW_Test` и цели `AITW_Test` (Game), `AITW_TestEditor` (Editor). Editor-модуль `AITW_TestEditor` содержит пример `UEditorSubsystem` для стенда на `MainLevel`. |
+| [`Config/`](../Config/) | Проектные `Default*.ini`. В `DefaultEngine.ini` карты запуска игры и редактора указывают на `/Game/AITW_Test/MainLevel`. |
+| [`Content/`](../Content/) | Основная карта `/Game/AITW_Test/MainLevel`. Её внешние пакеты лежат в `__ExternalActors__/AITW_Test/MainLevel` и `__ExternalObjects__/AITW_Test/MainLevel`. |
 | `Saved/Logs/` | Логи редактора и запуска. `Saved/`, `Intermediate/`, `Binaries/` и `DerivedDataCache/` — локальные результаты работы движка. |
 | [`.codex/config.toml`](../.codex/config.toml) | Официальный Unreal MCP для Codex, `http://127.0.0.1:8000/mcp`. |
 

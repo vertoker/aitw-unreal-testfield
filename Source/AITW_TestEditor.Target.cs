@@ -12,6 +12,7 @@ public class AITW_TestEditorTarget : TargetRules
 		DefaultBuildSettings = BuildSettingsVersion.V8;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
 		ExtraModuleNames.Add("AITW_Test");
+		ExtraModuleNames.Add("AITW_TestEditor");
 		ExtraModuleNames.Add("ColorCube");
 
 		// UBT's MSVC toolchain emits the IFC for the lamp's named module.
