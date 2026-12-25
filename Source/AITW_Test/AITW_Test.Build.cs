@@ -11,7 +11,7 @@ public class AITW_Test : ModuleRules
 	
 		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
 
-		PrivateDependencyModuleNames.AddRange(new string[] {  });
+		PrivateDependencyModuleNames.Add("AssetRegistry");
 
 		// Только тесты редактора используют API запуска и остановки PIE.
 		if (Target.bBuildEditor)
