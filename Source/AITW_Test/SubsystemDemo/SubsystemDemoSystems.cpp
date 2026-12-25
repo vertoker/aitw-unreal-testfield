@@ -1,6 +1,7 @@
 #include "SubsystemDemoSystems.h"
 
 #include "Algo/Count.h"
+#include "Engine/GameInstance.h"
 #include "Engine/Level.h"
 #include "Engine/World.h"
 #include "SubsystemDemoStation.h"
